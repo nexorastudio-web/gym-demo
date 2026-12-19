@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRON CULT FITNESS — Built by Discipline. Defined by Strength.</title>
+  <meta name="description" content="IRON CULT FITNESS — Premium strength, personal training, conditioning and functional fitness club. Sample commercial demo website." />
+  <meta name="theme-color" content="#080808" />
+
+  <!-- Open Graph (clean link preview for WhatsApp & social sharing) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="IRON CULT FITNESS — Built by Discipline. Defined by Strength." />
+  <meta property="og:description" content="Premium one-page fitness club showcase featuring training programs, coaching roster, membership plans, and instant WhatsApp enquiry integration." />
+
+  <!-- Inline SVG Favicon (prevents /favicon.ico 404 console error) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect width='28' height='28' fill='%23080808'/%3E%3Crect x='2' y='12.5' width='24' height='3' fill='%23f5f5f5'/%3E%3Crect x='4' y='6.5' width='3.2' height='15' fill='%23f5f5f5'/%3E%3Crect x='8.2' y='9' width='2.2' height='10' fill='%23f5f5f5'/%3E%3Crect x='20.8' y='6.5' width='3.2' height='15' fill='%23f5f5f5'/%3E%3Crect x='17.6' y='9' width='2.2' height='10' fill='%23f5f5f5'/%3E%3Crect x='12.5' y='12.5' width='3' height='3' fill='%23FF5A1F'/%3E%3C/svg%3E" />
+
+  <!-- Preload hero image for fast LCP -->
+  <link rel="preload" as="image" href="assets/images/hero-gym.jpg" fetchpriority="high" />
+
+  <!-- Fonts: Barlow Condensed (Display), Inter (Body), IBM Plex Mono (UI accents) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a href="#home" class="skip-link">Skip to content</a>
+
+  <!-- ======================================================================
+       SECTION 1: NAVIGATION
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="IRON CULT FITNESS — Home">
+        <svg class="brand-mark" width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="12.5" width="24" height="3" fill="currentColor" />
+          <rect x="4" y="6.5" width="3.2" height="15" fill="currentColor" />
+          <rect x="8.2" y="9" width="2.2" height="10" fill="currentColor" />
+          <rect x="20.8" y="6.5" width="3.2" height="15" fill="currentColor" />
+          <rect x="17.6" y="9" width="2.2" height="10" fill="currentColor" />
+          <rect x="12.5" y="12.5" width="3" height="3" fill="#FF5A1F" />
+        </svg>
+        <span class="brand-text">IRON CULT <span class="brand-sub">FITNESS</span></span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#programs" class="nav-link">Programs</a>
+        <a href="#trainers" class="nav-link">Trainers</a>
+        <a href="#membership" class="nav-link">Membership</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#"
+          class="btn btn-accent btn-sm header-cta"
+          data-wa-message="Hi IRON CULT FITNESS! I would like to join the gym. Please share membership details and timings."
+        >
+          JOIN NOW
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+          <span class="menu-line"></span>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#home" class="mobile-link"><span class="m-idx">01</span>Home</a>
+      <a href="#about" class="mobile-link"><span class="m-idx">02</span>About</a>
+      <a href="#programs" class="mobile-link"><span class="m-idx">03</span>Programs</a>
+      <a href="#trainers" class="mobile-link"><span class="m-idx">04</span>Trainers</a>
+      <a href="#membership" class="mobile-link"><span class="m-idx">05</span>Membership</a>
+      <a href="#contact" class="mobile-link"><span class="m-idx">06</span>Contact</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a
+        href="#"
+        class="btn btn-accent btn-full"
+        data-wa-message="Hi IRON CULT FITNESS! I would like to join the gym. Please share membership details and timings."
+      >
+        JOIN NOW ON WHATSAPP
+      </a>
+      <p class="mobile-hours mono">KOLHAPUR, MAHARASHTRA · DEMO SHOWCASE</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ====================================================================
+         SECTION 2: HERO
+         ==================================================================== -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-gym.jpg"
+          alt="Athlete chalking hands beside a loaded barbell in a dark industrial concrete gym"
+          width="1344"
+          height="756"
+          class="hero-img"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-trust mono">
+          <span class="trust-dot" aria-hidden="true"></span>
+          <span>TRAIN HARD. STAY CONSISTENT. GET STRONGER.</span>
+        </div>
+
+        <h1 class="hero-title">
+          BUILT BY DISCIPLINE.<br />
+          <span class="text-accent">DEFINED BY</span> STRENGTH.
+        </h1>
+
+        <p class="hero-lead">
+          Your journey to a stronger, healthier and more confident version of yourself starts here.
+        </p>
+
+        <div class="hero-actions">
+          <a
+            href="#"
+            class="btn btn-accent"
+            data-wa-message="Hi IRON CULT FITNESS! I want to start my fitness journey. Please share trial and membership details."
+          >
+            START YOUR JOURNEY
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            </svg>
+          </a>
+          <a href="#programs" class="btn btn-outline">
+            EXPLORE PROGRAMS
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <div class="container hero-bottom-inner mono">
+          <div class="hero-stat">
+            <span class="hero-stat-num">04</span>
+            <span class="hero-stat-label">TRAINING PROGRAMS</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">1:6</span>
+            <span class="hero-stat-label">COACH RATIO (DEMO)</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">₹1,499</span>
+            <span class="hero-stat-label">STARTING DEMO PLAN</span>
+          </div>
+          <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+            <span>SCROLL</span>
+            <span class="scroll-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: ABOUT US
+         ==================================================================== -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <img
+              src="assets/images/facility-racks.jpg"
+              alt="Clean and spacious gym interior featuring matte black steel power racks and oak lifting platforms"
+              width="1344"
+              height="756"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="media-badge mono">EST. DEMO · KOLHAPUR</div>
+          </div>
+
+          <div class="about-content reveal">
+            <p class="eyebrow mono">01 — ABOUT US</p>
+            <h2 class="section-title">
+              MORE THAN A GYM.<br />
+              A WAY OF <span class="text-accent">LIFE.</span>
+            </h2>
+            <p class="body-text">
+              Iron Cult Fitness is built for people who want real progress without distractions. From your first warm-up set to your heaviest personal record, every detail of the floor is designed around focus, discipline, and long-term consistency.
+            </p>
+            <p class="body-text">
+              Whether you are stepping under a barbell for the first time or pushing toward peak athletic conditioning, our trainers, equipment, and community keep you moving forward every week.
+            </p>
+
+            <ul class="about-pillars">
+              <li>
+                <span class="pillar-num mono">01</span>
+                <span>Modern training equipment built for heavy, safe daily work</span>
+              </li>
+              <li>
+                <span class="pillar-num mono">02</span>
+                <span>Professional trainers focused on form, consistency, and results</span>
+              </li>
+              <li>
+                <span class="pillar-num mono">03</span>
+                <span>Supportive fitness community that pushes everyone higher</span>
+              </li>
+              <li>
+                <span class="pillar-num mono">04</span>
+                <span>Clean and spacious workout environment with dedicated zones</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: TRAINING PROGRAMS
+         ==================================================================== -->
+    <section class="section section-dark" id="programs">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow mono">02 — TRAINING PROGRAMS</p>
+            <h2 class="section-title">FIND YOUR <span class="text-accent">STRENGTH.</span></h2>
+          </div>
+          <p class="section-sub">
+            Structured coaching blocks tailored to build raw strength, lean conditioning, and everyday athletic performance.
+          </p>
+        </div>
+
+        <div class="programs-grid">
+          <!-- Program 1 -->
+          <article class="program-item reveal">
+            <div class="program-media">
+              <img
+                src="assets/images/discipline-strength.jpg"
+                alt="Strength athlete preparing hands with chalk over a loaded barbell"
+                width="864"
+                height="1152"
+                class="obj-strength"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="program-idx mono">01</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Strength Training</h3>
+              <p class="program-desc">
+                Progressive barbell and resistance programming centered on squats, presses, deadlifts, and measurable strength gains.
+              </p>
+              <a
+                href="#"
+                class="program-link mono"
+                data-wa-message="Hi IRON CULT FITNESS! I'm interested in the Strength Training program. Please share timings and fees."
+              >
+                ENQUIRE NOW <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 2 -->
+          <article class="program-item reveal">
+            <div class="program-media">
+              <img
+                src="assets/images/facility-racks.jpg"
+                alt="Dedicated power rack and oak lifting platform set up for one-on-one personal training"
+                width="1344"
+                height="756"
+                class="program-img-rack"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="program-idx mono">02</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Personal Training</h3>
+              <p class="program-desc">
+                Focused 1-on-1 coaching built around your schedule, movement mechanics, nutrition habits, and target milestones.
+              </p>
+              <a
+                href="#"
+                class="program-link mono"
+                data-wa-message="Hi IRON CULT FITNESS! I'm interested in 1-on-1 Personal Training. Please share coach availability."
+              >
+                ENQUIRE NOW <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 3 -->
+          <article class="program-item reveal">
+            <div class="program-media">
+              <img
+                src="assets/images/discipline-conditioning.jpg"
+                alt="Athlete driving a heavy weighted prowler sled across dark conditioning turf"
+                width="864"
+                height="1152"
+                class="obj-upper"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="program-idx mono">03</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Weight Loss &amp; Conditioning</h3>
+              <p class="program-desc">
+                High-output sled drives, metabolic intervals, and endurance blocks designed to burn fat while protecting lean muscle.
+              </p>
+              <a
+                href="#"
+                class="program-link mono"
+                data-wa-message="Hi IRON CULT FITNESS! I'm interested in the Weight Loss & Conditioning program. Please share details."
+              >
+                ENQUIRE NOW <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Program 4 -->
+          <article class="program-item reveal">
+            <div class="program-media">
+              <img
+                src="assets/images/discipline-olympic.jpg"
+                alt="Female athlete holding a heavy barbell locked out overhead during functional lifting"
+                width="864"
+                height="1152"
+                class="obj-top"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="program-idx mono">04</span>
+            </div>
+            <div class="program-body">
+              <h3 class="program-title">Functional Fitness</h3>
+              <p class="program-desc">
+                Dynamic barbell complexes, loaded carries, core stability, and mobility drills that translate directly to real-world movement.
+              </p>
+              <a
+                href="#"
+                class="program-link mono"
+                data-wa-message="Hi IRON CULT FITNESS! I'm interested in the Functional Fitness program. Please share batch timings."
+              >
+                ENQUIRE NOW <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: WHY CHOOSE US
+         ==================================================================== -->
+    <section class="section section-alt" id="why">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow mono">03 — WHY IRON CULT</p>
+            <h2 class="section-title">BUILT FOR <span class="text-accent">RESULTS.</span></h2>
+          </div>
+          <p class="section-sub">
+            No gimmicks or overcrowded floors. Just the fundamentals executed at a serious commercial standard.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-item reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M5 20c0-3.9 3.1-7 7-7s7 3.1 7 7" />
+              </svg>
+            </div>
+            <span class="why-num mono">01</span>
+            <h3 class="why-title">Expert Coaching</h3>
+            <p class="why-desc">
+              Certified coaches on the floor guiding technique, load selection, and steady progression during every session.
+            </p>
+          </div>
+
+          <div class="why-item reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M3 12h18M6 8v8M18 8v8M4 10v4M20 10v4" />
+              </svg>
+            </div>
+            <span class="why-num mono">02</span>
+            <h3 class="why-title">Premium Equipment</h3>
+            <p class="why-desc">
+              Heavy-duty racks, calibrated plates, quality barbells, sled turf, and clean recovery areas maintained daily.
+            </p>
+          </div>
+
+          <div class="why-item reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M12 3v18M3 12h18" />
+                <circle cx="12" cy="12" r="8" />
+              </svg>
+            </div>
+            <span class="why-num mono">03</span>
+            <h3 class="why-title">Personalized Training</h3>
+            <p class="why-desc">
+              Plans matched to your experience level — whether building strength, losing body fat, or improving overall stamina.
+            </p>
+          </div>
+
+          <div class="why-item reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <span class="why-num mono">04</span>
+            <h3 class="why-title">Supportive Community</h3>
+            <p class="why-desc">
+              A disciplined, respectful atmosphere where beginners and experienced lifters train side by side without ego.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: MEET OUR TRAINERS
+         ==================================================================== -->
+    <section class="section section-dark" id="trainers">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow mono">04 — COACHING TEAM</p>
+            <h2 class="section-title">MEET OUR <span class="text-accent">TRAINERS.</span></h2>
+          </div>
+          <p class="section-sub">
+            Sample demo profiles illustrating how your gym's real coaching team can be showcased to build member trust.
+          </p>
+        </div>
+
+        <div class="demo-notice mono reveal">
+          SAMPLE DEMO CONTENT — Fictional trainer names, images and profiles used strictly for presentation.
+        </div>
+
+        <div class="trainers-grid">
+          <article class="trainer-item reveal">
+            <div class="trainer-media">
+              <img
+                src="assets/images/discipline-strength.jpg"
+                alt="Sample demo photo representing Strength Coach Rohan Kulkarni"
+                width="864"
+                height="1152"
+                class="trainer-img trainer-crop-1"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="trainer-tag mono">DEMO PROFILE</span>
+            </div>
+            <div class="trainer-body">
+              <h3 class="trainer-name">Rohan Kulkarni</h3>
+              <p class="trainer-role mono">HEAD STRENGTH COACH</p>
+              <p class="trainer-bio">
+                Specializes in progressive barbell strength, posture mechanics, and structured fat-to-muscle transformation blocks.
+              </p>
+            </div>
+          </article>
+
+          <article class="trainer-item reveal">
+            <div class="trainer-media">
+              <img
+                src="assets/images/discipline-olympic.jpg"
+                alt="Sample demo photo representing Functional Coach Ananya Deshmukh"
+                width="864"
+                height="1152"
+                class="trainer-img trainer-crop-2"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="trainer-tag mono">DEMO PROFILE</span>
+            </div>
+            <div class="trainer-body">
+              <h3 class="trainer-name">Ananya Deshmukh</h3>
+              <p class="trainer-role mono">FUNCTIONAL &amp; LIFTING COACH</p>
+              <p class="trainer-bio">
+                Focuses on clean overhead movement, mobility, core resilience, and confidence-building coaching for women and beginners.
+              </p>
+            </div>
+          </article>
+
+          <article class="trainer-item reveal">
+            <div class="trainer-media">
+              <img
+                src="assets/images/discipline-conditioning.jpg"
+                alt="Sample demo photo representing Conditioning Coach Vikram Patil"
+                width="864"
+                height="1152"
+                class="trainer-img trainer-crop-3"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="trainer-tag mono">DEMO PROFILE</span>
+            </div>
+            <div class="trainer-body">
+              <h3 class="trainer-name">Vikram Patil</h3>
+              <p class="trainer-role mono">CONDITIONING &amp; FAT-LOSS SPECIALIST</p>
+              <p class="trainer-bio">
+                Designs sustainable conditioning circuits, athletic endurance plans, and practical habit coaching for busy professionals.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 7: MEMBERSHIP PLANS
+         ==================================================================== -->
+    <section class="section section-alt" id="membership">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow mono">05 — MEMBERSHIP</p>
+            <h2 class="section-title">INVEST IN <span class="text-accent">YOURSELF.</span></h2>
+          </div>
+          <p class="section-sub">
+            Clear, straightforward pricing tiers designed to turn website visitors into WhatsApp enquiries immediately.
+          </p>
+        </div>
+
+        <div class="demo-notice mono reveal">
+          ILLUSTRATIVE DEMO PRICING — Sample plans shown for demonstration purposes only, not actual offers.
+        </div>
+
+        <div class="plans-grid">
+          <!-- Monthly -->
+          <article class="plan-col reveal">
+            <div class="plan-top">
+              <span class="plan-label mono">DURATION · 1 MONTH</span>
+              <h3 class="plan-name">Monthly</h3>
+              <p class="plan-sub">Flexible entry to experience the equipment, coaching floor, and atmosphere.</p>
+            </div>
+
+            <div class="plan-price">
+              <span class="price-val">₹1,499</span>
+              <span class="price-unit mono">/ MONTH*</span>
+            </div>
+
+            <ul class="plan-features">
+              <li>Full gym floor &amp; strength zone access</li>
+              <li>Cardio &amp; functional turf access</li>
+              <li>Initial fitness orientation session</li>
+              <li>Locker &amp; changing room access</li>
+            </ul>
+
+            <a
+              href="#"
+              class="btn btn-outline btn-full"
+              data-wa-plan="Monthly (₹1,499 / 1 month)"
+            >
+              JOIN NOW
+            </a>
+          </article>
+
+          <!-- Quarterly (Recommended) -->
+          <article class="plan-col plan-recommended reveal">
+            <div class="plan-rec-flag mono">RECOMMENDED</div>
+            <div class="plan-top">
+              <span class="plan-label mono">DURATION · 3 MONTHS</span>
+              <h3 class="plan-name">Quarterly</h3>
+              <p class="plan-sub">Ideal commitment window to build visible strength, routine, and real momentum.</p>
+            </div>
+
+            <div class="plan-price">
+              <span class="price-val">₹3,999</span>
+              <span class="price-unit mono">/ 3 MONTHS*</span>
+            </div>
+
+            <ul class="plan-features">
+              <li>Everything included in Monthly</li>
+              <li>Structured 12-week workout roadmap</li>
+              <li>Monthly progress &amp; body-comp check-in</li>
+              <li>Priority trainer guidance on the floor</li>
+              <li>Saves ₹498 vs monthly billing (demo)</li>
+            </ul>
+
+            <a
+              href="#"
+              class="btn btn-accent btn-full"
+              data-wa-plan="Quarterly — Recommended (₹3,999 / 3 months)"
+            >
+              JOIN NOW
+            </a>
+          </article>
+
+          <!-- Annual -->
+          <article class="plan-col reveal">
+            <div class="plan-top">
+              <span class="plan-label mono">DURATION · 12 MONTHS</span>
+              <h3 class="plan-name">Annual</h3>
+              <p class="plan-sub">Best long-term value for committed lifters making training a permanent habit.</p>
+            </div>
+
+            <div class="plan-price">
+              <span class="price-val">₹11,999</span>
+              <span class="price-unit mono">/ YEAR*</span>
+            </div>
+
+            <ul class="plan-features">
+              <li>Everything included in Quarterly</li>
+              <li>4 complimentary 1-on-1 form check sessions</li>
+              <li>Quarterly training plan updates</li>
+              <li>Guest pass privileges (sample benefit)</li>
+              <li>Lowest effective monthly rate (demo)</li>
+            </ul>
+
+            <a
+              href="#"
+              class="btn btn-outline btn-full"
+              data-wa-plan="Annual (₹11,999 / 12 months)"
+            >
+              JOIN NOW
+            </a>
+          </article>
+        </div>
+
+        <p class="plan-disclaimer mono reveal">
+          *All prices, benefits, and offers above are sample demo figures for website showcase purposes only.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 8: TESTIMONIALS
+         ==================================================================== -->
+    <section class="section section-dark" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow mono">06 — TESTIMONIALS</p>
+            <h2 class="section-title">SAMPLE <span class="text-accent">STORIES.</span></h2>
+          </div>
+          <p class="section-sub">
+            Placeholder member quotes demonstrating layout and hierarchy. Replace with verified member feedback before launch.
+          </p>
+        </div>
+
+        <div class="demo-notice mono reveal">
+          ILLUSTRATIVE PLACEHOLDER REVIEWS — Fictional demo quotes only. Not verified customer reviews.
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-item reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p class="quote-text">
+              The atmosphere keeps you locked in the moment you walk through the door. Trainers actually watch your form instead of ignoring you after day one.
+            </p>
+            <footer class="quote-footer">
+              <strong>Siddharth J.</strong>
+              <span class="mono">SAMPLE DEMO MEMBER · 8 MONTHS</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-item reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p class="quote-text">
+              Clean floor, proper equipment, zero ego. I started with basic strength movements and feel significantly stronger and more confident in my routine.
+            </p>
+            <footer class="quote-footer">
+              <strong>Meera N.</strong>
+              <span class="mono">SAMPLE DEMO MEMBER · 6 MONTHS</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-item reveal">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <p class="quote-text">
+              Having a clear program instead of guessing workouts every evening changed everything. Staying consistent became straightforward for the first time.
+            </p>
+            <footer class="quote-footer">
+              <strong>Aditya S.</strong>
+              <span class="mono">SAMPLE DEMO MEMBER · 1 YEAR</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 9: FINAL CALL TO ACTION
+         ==================================================================== -->
+    <section class="cta-banner" id="cta" aria-label="Final Call To Action">
+      <div class="cta-media">
+        <img
+          src="assets/images/discipline-recovery.jpg"
+          alt="Warm amber architectural lighting inside Iron Cult Fitness studio"
+          width="864"
+          height="1152"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="cta-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container cta-content reveal">
+        <p class="eyebrow mono">START TODAY</p>
+        <h2 class="cta-title">
+          YOUR STRONGEST VERSION<br />
+          <span class="text-accent">STARTS TODAY.</span>
+        </h2>
+        <p class="cta-sub">
+          Stop waiting for the perfect moment. Take the first step today.
+        </p>
+        <div class="cta-actions">
+          <a
+            href="#"
+            class="btn btn-accent"
+            data-wa-message="Hi IRON CULT FITNESS! I'm ready to get started. Please share details for visiting the gym."
+          >
+            GET STARTED NOW
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            </svg>
+          </a>
+          <button
+            type="button"
+            class="btn btn-outline"
+            data-open-enquiry="a Free Gym Tour"
+          >
+            BOOK A QUICK ENQUIRY
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       SECTION 10: CONTACT & FOOTER
+       ====================================================================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a href="#home" class="brand">
+            <svg class="brand-mark" width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="2" y="12.5" width="24" height="3" fill="currentColor" />
+              <rect x="4" y="6.5" width="3.2" height="15" fill="currentColor" />
+              <rect x="8.2" y="9" width="2.2" height="10" fill="currentColor" />
+              <rect x="20.8" y="6.5" width="3.2" height="15" fill="currentColor" />
+              <rect x="17.6" y="9" width="2.2" height="10" fill="currentColor" />
+              <rect x="12.5" y="12.5" width="3" height="3" fill="#FF5A1F" />
+            </svg>
+            <span class="brand-text">IRON CULT <span class="brand-sub">FITNESS</span></span>
+          </a>
+          <p class="footer-desc">
+            A premium gym website sales demonstration built to showcase modern design, mobile responsiveness, and direct WhatsApp lead conversion.
+          </p>
+          <a
+            href="#"
+            class="btn btn-accent btn-sm footer-wa-btn"
+            data-wa-message="Hi IRON CULT FITNESS! I have a question about memberships and gym timings."
+          >
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 20l1.3-5.3A8.4 8.4 0 1 1 21 11.5Z" />
+            </svg>
+            WHATSAPP ENQUIRY
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading mono">NAVIGATION</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#programs">Programs</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#membership">Membership</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading mono">CONTACT (PLACEHOLDER)</h3>
+          <ul class="footer-info">
+            <li>
+              <span class="info-k mono">LOCATION</span>
+              <span>Kolhapur, Maharashtra</span>
+            </li>
+            <li>
+              <span class="info-k mono">PHONE</span>
+              <span>+91 98XXX XXXXX (Placeholder)</span>
+            </li>
+            <li>
+              <span class="info-k mono">INSTAGRAM</span>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="ig-link">@ironcultfitness.demo (Placeholder)</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading mono">OPENING HOURS (SAMPLE)</h3>
+          <ul class="footer-info">
+            <li>
+              <span class="info-k mono">MON – SAT</span>
+              <span>05:30 AM – 10:00 PM</span>
+            </li>
+            <li>
+              <span class="info-k mono">SUNDAY</span>
+              <span>07:00 AM – 01:00 PM</span>
+            </li>
+            <li>
+              <span class="info-k mono">NOTE</span>
+              <span class="muted-note">Replace with actual gym timings</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom mono">
+        <span>© 2026 IRON CULT FITNESS · ALL DETAILS ARE FICTIONAL DEMO CONTENT</span>
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Enquiry Button -->
+  <a
+    href="#"
+    class="wa-float"
+    aria-label="Enquire on WhatsApp"
+    data-wa-message="Hi IRON CULT FITNESS! I saw your website and would like to enquire about joining."
+  >
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+      <path d="M21 11.5a8.4 8.4 0 0 1-12.5 7.3L3 20l1.3-5.3A8.4 8.4 0 1 1 21 11.5Z" />
+      <path d="M9.5 9.2c.2-.4.5-.4.7-.4h.6c.2 0 .4.1.5.4l.7 1.6c.1.2.1.4-.1.6l-.5.6c-.1.1-.1.3 0 .5.4.7 1 1.4 1.8 1.8.2.1.4.1.5 0l.7-.5c.2-.1.4-.2.6-.1l1.5.7c.2.1.4.3.4.5 0 .4-.2 1-.6 1.3-.5.4-1.2.6-2 .4-1.3-.3-2.6-1.1-3.7-2.2s-1.8-2.3-2.1-3.5c-.2-.7 0-1.4.4-1.9Z" stroke-width="1.3" />
+    </svg>
+  </a>
+
+  <!-- Quick Enquiry Modal (composes a custom pre-filled WhatsApp message) -->
+  <div class="modal-backdrop" id="enquiry-modal" role="dialog" aria-modal="true" aria-labelledby="enquiry-title" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="enquiry-modal-close" aria-label="Close enquiry dialog">×</button>
+      <span class="eyebrow mono">WHATSAPP ENQUIRY</span>
+      <h3 class="modal-title" id="enquiry-title">Enquire About <span id="enquiry-plan-name" class="text-accent">Gym Visit</span></h3>
+      <p class="modal-sub">Enter your details below to launch a pre-filled WhatsApp message.</p>
+
+      <form id="enquiry-form" class="modal-form">
+        <label class="field">
+          <span class="field-label mono">YOUR NAME (OPTIONAL)</span>
+          <input type="text" id="enquiry-name" placeholder="Enter your name" autocomplete="name" />
+        </label>
+        <label class="field">
+          <span class="field-label mono">PRIMARY GOAL</span>
+          <select id="enquiry-goal">
+            <option value="Strength & Muscle Building">Strength &amp; Muscle Building</option>
+            <option value="Weight Loss & Conditioning">Weight Loss &amp; Conditioning</option>
+            <option value="Personal Training">1-on-1 Personal Training</option>
+            <option value="Functional Fitness">Functional Fitness</option>
+            <option value="General Fitness">General Fitness</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-accent btn-full">OPEN WHATSAPP MESSAGE</button>
+        <p class="modal-note mono" id="enquiry-demo-note">Uses configurable placeholder WhatsApp number.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
